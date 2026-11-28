@@ -4,17 +4,26 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
+    "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1",
     "check": "node --check src/index.js && node --check src/controllers/authController.js && node --check src/controllers/productController.js && node --check src/controllers/categoryController.js && node --check src/controllers/orderController.js && node --check src/services/authService.js && node --check src/services/productService.js && node --check src/services/categoryService.js && node --check src/services/orderService.js",
-    "dev": "nodemon src/index.js",
-    "start": "node src/index.js"
+    "dev": "tsx watch src/index.js",
+    "start": "node dist/index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "nodemon": "^3.1.11"
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.11",
+    "nodemon": "^3.1.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
@@ -23,7 +32,7 @@
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
-    "mysql2": "^3.17.1",
-    "multer": "^2.1.1"
+    "multer": "^2.1.1",
+    "mysql2": "^3.17.1"
   }
 }
